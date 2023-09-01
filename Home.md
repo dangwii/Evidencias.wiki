@@ -52,3 +52,50 @@ _Funciones_
 _Lenguajes de programacion compilados e interpretados_
 
 **Sesion 5:**
+
+**Sesion 6:**
+Tarea: Hacer un Script que junte
+-Binario a decimal
+-Decimal a binario
+-Operaciones Básicas
+
+Investigar:
+
+-Tablas de verdad: Una tabla de verdad muestra el valor de verdad es una proposición compuesta, para la combinación de verdad que se pueda asignar. 
+
+- Circuitos integrados: Un circuito integrado, también conocido como chip o microchip, es una estructura de pequeñas dimensiones del material semiconductor, normalmente silicio, de algunos milímetros cuadrados de superficie, usados en relojes, automóviles, televisores, celulares, computadoras, etc...
+
+-Algebra booleana: Se utiliza para modelar los circuitos electrónicos. Un dispositivo electrónico esta constituido por un numero de circuitos. Cada circuitos puede diseñarse aplicando las reglas del algebra de Boole. Los elementos básicos de los circuitos se denominan compuestos.
+
+-Representación de datos: Consiste en organizar y estructurar datos que e hayan recopilado con la finalidad de convertirlos en información, de manera que esta pueda ser utilizada para alcanzar determinado objetivo.
+
+-Se explico el ejercicio de Binario a Decimal:
+
+(Se hace un diagrama de flujo)
+
+Pseudocodigo:
+1. Obtener el binario
+2. Validar si el carácter == 1
+3. Elevar al cuadrado a la posición y súmalo al resultado
+4. Siguiente caracter
+5. Validar la longitud de la cadena
+6. Imprimir
+
+**Sesion 7:**
+
+-Tablas de verdad: Una tabla de verdad muestra el valor de verdad es una proposición compuesta, para la combinación de verdad que se pueda asignar. 
+-Operadores lógicos: AND, NOT, OUR
+
+-Tabla de verdad AND: La entrada debe tener dos 1 para que el resultado sea 1 pero si tiene un |0| |1| o |0| |0|  el resultado sera 0
+-Tabla de verdad OUR: La entrada mínima debe tener un 1 para que el resultado sea 1, ejemplo |1| |0| el resultado sera 1
+-Tabla de verdad NOT_ La entrada es lo contrario al resultado por ejemplo, |0| el resultado va a ser 1 y |1| el resultado va a ser 0
+
+-Se enseño como utilizar la tabla de verdad con AND, NOT Y OUR con las formulas (A+B)C + (CB) + (A+B) y AB NOT C + NOT (CB)A + NOT A CB + NOT B(C+A)
+
+Simbologia:
+
++ = Our
+* = AND
+¬ = NOT
+
+-Tambien se aprendio a como hacer el diagrama de un circuito mediante la tabla de verdad
