@@ -4,6 +4,7 @@
 
 _-Presentacion de la materia_
 _-Rubrica_
+
 _-Dinamica de clase_
 
 **Sesion 2:**
@@ -22,6 +23,7 @@ _-Concepto de servidor:_
 Es un sistema que proporciona recursos, datos, servicios o programas a otros ordenadores, conocidos como clientes, a través de una red.
 
 _-Muestra de la raspberry pi, sniffercat, huntercat_
+
 _-Definicion de lo que es una computadora:_
 A lo que se le considera una computadora es aquella que tenga un procesador, para procesar los datos de entrada, que se obtiene la información conveniente y se le envia a las unidades de salida.
 
@@ -44,20 +46,20 @@ Es una cadena finita de bits que son manejados como un conjunto por la máquina.
 
 **Sesion 4:**
 
-_Introduccion rapida a Python3_
-_Asignacion_
-_Control de flujo_
-_Manejo de datos_
-_Funciones_
-_Lenguajes de programacion compilados e interpretados_
+* _Introduccion rapida a Python3_
+* _Asignacion_
+* _Control de flujo_
+* _Manejo de datos_
+* _Funciones_
+* _Lenguajes de programacion compilados e interpretados_
 
 **Sesion 5:**
 
 **Sesion 6:**
 Tarea: Hacer un Script que junte
--Binario a decimal
--Decimal a binario
--Operaciones Básicas
+* -Binario a decimal
+* -Decimal a binario
+* -Operaciones Básicas
 
 Investigar:
 
@@ -94,8 +96,8 @@ Pseudocodigo:
 
 Simbologia:
 
-+ = Our
-* = AND
-¬ = NOT
+"+" = Our
+"*" = AND
+"¬" = NOT
 
 -Tambien se aprendio a como hacer el diagrama de un circuito mediante la tabla de verdad
