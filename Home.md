@@ -19,9 +19,42 @@
 
 2. Software: Conjunto de actividades informáticas dedicadas al proceso de creación, diseño, despliegue y compatibilidad de software.
 
-* **_-Partes de una computadora_** (Enlistas las parte de una computadora, hardware, software, perifericos, entrada y salida, etc ...)
+* **_-Partes de una computadora_** 
 
-* **_-Concepto de workstation:_**
+**Hardware:**
+1. _Motherboard_
+2. _Procesador_
+3. _Memoria RAM_
+4. _SSD_
+5. _Disco Duro_
+6. _Tarjeta de video_
+7. _Tarjeta de interfaz de red_
+8. _Tarjeta de interfaz de audio_
+9. _Fuente de poder_
+10. _Unidad de lectura_
+
+**Software:**
+1. _Sistema Operativo_
+2. _Antivirus_
+3. _Paquetes de ofimática_
+4. _Navegadores Web_
+
+**Periféricos de Entrada:**
+1. _Teclado_
+2. _Mouse_ 
+3. _Escaner_
+4. _Camara_
+5. _Microfono_
+
+**Periféricos de Salida: **
+1. _Monitor_
+2. _Bocinas_
+3. _Impresora_
+4. _Proyector_
+5. _Auriculares_
+
+
+* **_-Concepto de Workstation:_**
 Es un ordenador personal que se utiliza para aplicaciones de alta gama como diseño gráfico, edición de vídeo, diseño 3D, diseño CAD u otros programas que exigen mucha CPU y RAM.
 
 * **_-Concepto de servidor:_**
@@ -132,3 +165,8 @@ _**Interpretados:**_ Un lenguaje interpretado es un lenguaje de programación pa
 * "¬" = NOT
 
 -Tambien se aprendio a como hacer el diagrama de un circuito mediante la tabla de verdad
+
+
+***
+
+**Sesion 8:**
