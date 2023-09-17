@@ -90,7 +90,7 @@ Es una cadena finita de bits que son manejados como un conjunto por la máquina.
 
 **Sesion 4:**
 
-* **_Introduccion rapida a Python3_**
+* **_Introduccion rapida a Python3:_**
 Python es un lenguaje de programación ampliamente utilizado en las aplicaciones web, el desarrollo de software, la ciencia de datos y el machine learning (ML).
 
 * _Asignacion_
