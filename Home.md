@@ -46,7 +46,7 @@
 4. _Camara_
 5. _Microfono_
 
-**Periféricos de Salida: **
+**Periféricos de Salida:**
 1. _Monitor_
 2. _Bocinas_
 3. _Impresora_
