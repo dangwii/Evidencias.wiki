@@ -2,11 +2,11 @@
 
 **Sesion 1:**
 
-*  **_-Presentacion de la materia_**
+* >  **_-Presentacion de la materia_**
 
-*  **_-Rubrica_**
+*  > **_-Rubrica_**
 
-*  **_-Dinamica de clase_**
+*  > **_-Dinamica de clase_**
 
 
 ***
