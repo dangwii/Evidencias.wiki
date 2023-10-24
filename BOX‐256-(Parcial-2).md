@@ -77,7 +77,7 @@ JMP @00 000 000
 ![](https://i.ibb.co/V93Z52X/checkboard-ii.png)
 
 ***
-## FourSquare
+## Four Square
 
 > MOV 004 @0F 001  
 ADD @0D 001 @0D  
@@ -98,7 +98,9 @@ JMP @00 000 000
 
 ***
 
-## 
+## Four Square II
+
+
 
 
 
